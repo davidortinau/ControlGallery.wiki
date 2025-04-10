@@ -57,7 +57,7 @@ protected override async void OnAppearing()
 }
 ```
 
-➡️ [Next: Audit Layout Complexity](./layout-performance.md)
+➡️ [Next: Audit Layout Complexity](./layout-performance)
 
 ## 📚 Additional Resources
 - [Async Programming with async and await - Microsoft Docs](https://learn.microsoft.com/dotnet/csharp/programming-guide/concepts/async/)

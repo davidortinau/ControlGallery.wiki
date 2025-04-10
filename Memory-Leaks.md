@@ -17,4 +17,4 @@ Memory leaks in .NET MAUI apps often come from lingering references in events, s
 ## 📦 Tools
 Use `dotnet-gcdump` or Visual Studio’s Diagnostic Tools to inspect memory growth.
 
-➡️ [Next: Optimize Image Usage](./image-asset-optimization.md)
+➡️ [Next: Optimize Image Usage](./image-asset-optimization)

@@ -1,3 +1,5 @@
+# .NET MAUI Performance Troubleshooting Index
+
 This is the starting point for developers who want to improve the performance of their .NET MAUI applications. It includes focused guides that help you:
 
 - Identify common problems in layout, async code, memory usage, and startup time

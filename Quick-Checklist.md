@@ -32,4 +32,4 @@ These are simple checks and fixes you can apply before diving into profiling too
 
 If the problem persists after this, continue to a deep-dive guide.
 
-➡️ [[Next: Validate Async/Await and UI Responsiveness](https://github.com/davidortinau/ControlGallery/wiki/async-and-ui-thread.md)](./async-and-ui-thread.md)
+➡️ [Next: Validate Async/Await and UI Responsiveness](./async-and-ui-thread)

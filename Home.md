@@ -207,7 +207,7 @@ You can follow one guide at a time or work through them all. If you're not sure 
 >
 > # Open a trace in PerfView (Windows)
 >  PerfView.exe trace.nettrace
-
+> 
 > **Top‑Priority Problem Areas (in impact order)**
 > 1. UI‑thread blocking & async/await mistakes  
 > 2. Excessive layout complexity & un‑virtualised lists  

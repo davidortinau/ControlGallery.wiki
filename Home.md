@@ -23,3 +23,25 @@ This is the starting point for developers who want to improve the performance of
 | [common-patterns-and-fixes](./common-patterns-and-fixes) | Fixes for frequently encountered issues |
 
 You can follow one guide at a time or work through them all. If you're not sure where to start, use the **[Quick Checklist](./quick-checklist)**.
+
+----
+
+> 💬 **Copilot Chat Prompt**
+> ```text
+> I've collected trace and memory data from my .NET MAUI app. Help me interpret the results and suggest fixes for common performance issues.
+> 
+> Run these checks for me:
+> 1. Analyze async/await patterns (blocking calls, async void methods, UI thread work)
+> 2. Audit layout complexity (excessive nesting, non-virtualized lists)
+> 3. Identify memory leaks (event handler subscriptions, unmanaged resources)
+> 4. Review image/resource usage
+> 5. Check startup and build configurations
+> 
+> For each finding, categorize with:
+> ✅ Optimized/no issue
+> ❌ Critical issue
+> ⚠️ Potential issue
+> ℹ️ Informational note
+> 
+> For each issue, provide code fixes and configuration suggestions.
+> ```

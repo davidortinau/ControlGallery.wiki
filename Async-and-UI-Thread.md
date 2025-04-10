@@ -24,6 +24,6 @@ var result = await service.GetDataAsync();
 2. Convert them to `await` patterns wherever possible
 3. Identify heavy work running on the UI thread and move to `Task.Run`
 
-➡️ [[Next: Audit Layout Complexity](https://github.com/davidortinau/ControlGallery/wiki/layout-performance.md)](./layout-performance.md)
+➡️ [Next: Audit Layout Complexity](./layout-performance)
 
 ---

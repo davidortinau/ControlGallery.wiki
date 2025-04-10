@@ -14,4 +14,4 @@ Improper image usage can lead to high memory usage and laggy UI.
 - Enable caching on `UriImageSource`
 - Use SVGs or vector images for icons/logos
 
-➡️ [Next: Optimize Startup Performance](./startup-performance.md)
+➡️ [Next: Optimize Startup Performance](./startup-performance)

@@ -3,8 +3,6 @@
 > Help me identify performance issues in my .NET MAUI layouts. Look for deeply nested layouts (e.g., nested StackLayouts), ScrollViews with many children, visual tree depth over 10, or pages with more than 50 elements. Suggest layout simplifications.
 > ```
 
-# Layout Performance Guide
-
 Overly complex or deep layouts increase layout time and memory usage.
 
 ## 🔍 What to Look For

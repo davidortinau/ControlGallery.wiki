@@ -14,4 +14,4 @@ Start-up time impacts the first impression of your app. Slower startup is often 
 - Delay non-critical work until after the first screen renders
 - Avoid blocking file IO or HTTP calls in startup code
 
-➡️ [Next: Capture a Performance Trace](./profiling-guide.md)
+➡️ [Next: Capture a Performance Trace](./profiling-guide)

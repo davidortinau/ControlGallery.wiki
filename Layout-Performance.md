@@ -15,4 +15,4 @@ Overly complex or deep layouts increase layout time and memory usage.
 - Move non-visible elements out of the live tree
 - Use `CollectionView` with virtualization instead of `ScrollView`
 
-➡️ [[Next: Catch Memory Leaks](https://github.com/davidortinau/ControlGallery/wiki/memory-leaks.md)](./memory-leaks.md)
+➡️ [Next: Catch Memory Leaks](./memory-leaks)

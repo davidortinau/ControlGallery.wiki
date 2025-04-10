@@ -18,4 +18,4 @@ Use `dotnet-trace`, Speedscope, and PerfView to capture CPU or memory traces.
 - Look for long-running methods (hot spots)
 - Check if work is being done on the UI thread
 
-➡️ [Next: Apply Fixes](./common-patterns-and-fixes.md)
+➡️ [Next: Apply Fixes](./common-patterns-and-fixes)
